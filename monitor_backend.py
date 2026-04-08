@@ -9,7 +9,7 @@ class SystemMonitor:
         # Network tracking - Use TOTAL instead of per-interface
         self.last_net_io = psutil.net_io_counters()
         self.last_net_time = time.time()
-        # Track totals from start
+        
         self.start_bytes_sent = self.last_net_io.bytes_sent
         self.start_bytes_recv = self.last_net_io.bytes_recv
         print(f"✓ Network monitoring initialized")
